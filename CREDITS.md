@@ -1,0 +1,26 @@
+# Credits and licences
+
+## Engine
+
+This port is built on [Looking Glass](https://github.com/looking-glass-project/LookingGlass) by the Looking Glass
+contributors. Its licence files are `LICENSE-MIT` and `LEGAL.md` in that repository. The MIT grant covers the
+engine code and documentation its contributors wrote; it does not cover the original game content.
+The Vita port lives in the fork [Anezium/LookingGlass](https://github.com/Anezium/LookingGlass).
+
+## Vita libraries and tools
+
+- vitaGL by Rinnegatamante.
+- VitaSDK and its contributors.
+- The Vita backends for miniquad and cpal in the forks [Anezium/miniquad](https://github.com/Anezium/miniquad)
+  and [Anezium/cpal](https://github.com/Anezium/cpal).
+- The newlib Vita port by its contributors, and RedBlackTree by Dynmi.
+
+The full list of statically linked libraries, with their licences, is in `THIRD_PARTY_NOTICES-vita.txt`. It is
+attached to every release and included in the VPK. Some LGPL libraries are linked statically. The LGPL relink
+bundle attached to each release holds their sources and the object files needed to relink the game.
+
+## Game
+
+American McGee's Alice and its original content belong to Electronic Arts and their respective rights holders.
+No game assets and no Sony shader compiler are included. This port is not endorsed by Electronic Arts, Sony or
+the Looking Glass project.
