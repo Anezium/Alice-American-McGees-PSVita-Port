@@ -35,6 +35,15 @@ game's engine written in Rust, compiled for the Vita with vitaGL.
    SHA-256 hashes of the tested files are in [INSTALL-CHECK.md](INSTALL-CHECK.md) if you want to check your copy.
 3. Close VitaShell and start **American McGee's Alice** from LiveArea.
 
+### Updating from an earlier build
+
+1. Back up `ux0:data/alice/private/` (saves and settings).
+2. Delete the old bubble from LiveArea first, then install the new VPK. Installing over an existing bubble keeps
+   the old LiveArea pictures.
+3. Delete `ux0:data/alice/private/vita_renderer.json` if it exists. The game then uses the settings built into
+   this version. An older file can turn off newer improvements without any message.
+4. Leave the `saves` folder in place. Your saves keep working.
+
 The first launch builds the shader cache and takes longer than later launches. If a file is missing, the game
 shows the folder and the missing names, then exits when you press OK. If the shader compiler is missing, it says so
 and exits too.
