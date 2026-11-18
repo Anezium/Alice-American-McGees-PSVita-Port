@@ -21,7 +21,7 @@ Follow [README.md](README.md). If you installed an earlier test build, delete it
 | File | What it is |
 |---|---|
 | `AmericanMcGeesAlice.vpk` | the game, install with VitaShell |
-| `alice-lgpl-rc18.tar.gz` | LGPL sources and object files to relink the game |
+| `alice-lgpl-rc19.tar.gz` | LGPL sources and object files to relink the game |
 | `THIRD_PARTY_NOTICES-vita.txt` | licences of every library linked into the game |
 | `SHA256SUMS` | checksums of the files above |
 

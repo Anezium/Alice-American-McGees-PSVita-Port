@@ -10,7 +10,7 @@ frames are faster than the given time; 50 ms is 20 fps.
 
   | Map | Where | Measured p95 |
   |---|---|---:|
-  | `jlair2` | the Jabberwock fight, worst during its fire breath | about 65 ms |
+  | `jlair2` | the Jabberwock fight, worst during its fire breath | about 62 ms |
   | `wchess1` | the chess board fights | about 53 to 63 ms |
   | `skool1` | the busiest part of the map | about 51 ms |
 
