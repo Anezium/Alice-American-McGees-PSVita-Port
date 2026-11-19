@@ -28,7 +28,7 @@ Follow [README.md](README.md). If you installed an earlier test build, delete it
 | `THIRD_PARTY_NOTICES-vita.txt` | licences of every library linked into the game |
 | `SHA256SUMS` | checksums of the files above |
 
-Engine source: tag `vita-v1.0.0` on [Anezium/LookingGlass](https://github.com/Anezium/LookingGlass).
+Engine source: tag `vita-v1.0.0` on [Anezium/LookingGlass-PSVita](https://github.com/Anezium/LookingGlass-PSVita).
 
 American McGee's Alice belongs to Electronic Arts. This project is not affiliated with or endorsed by Electronic
 Arts, Sony or the Looking Glass project.

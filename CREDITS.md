@@ -5,7 +5,7 @@
 This port is built on [Looking Glass](https://github.com/looking-glass-project/LookingGlass) by the Looking Glass
 contributors. Its licence files are `LICENSE-MIT` and `LEGAL.md` in that repository. The MIT grant covers the
 engine code and documentation its contributors wrote; it does not cover the original game content.
-The Vita port lives in the fork [Anezium/LookingGlass](https://github.com/Anezium/LookingGlass).
+The Vita port lives in the fork [Anezium/LookingGlass-PSVita](https://github.com/Anezium/LookingGlass-PSVita).
 
 ## Vita libraries and tools
 

@@ -82,7 +82,7 @@ slow it down. Making it faster is the main work after the first release; see [KN
 
 ## Source code and licences
 
-- Engine source for this port: [Anezium/LookingGlass](https://github.com/Anezium/LookingGlass), a fork of
+- Engine source for this port: [Anezium/LookingGlass-PSVita](https://github.com/Anezium/LookingGlass-PSVita), a fork of
   Looking Glass with the Vita backend.
 - Every release ships the third-party notices and the LGPL relink bundle next to the VPK.
   See [CREDITS.md](CREDITS.md).
