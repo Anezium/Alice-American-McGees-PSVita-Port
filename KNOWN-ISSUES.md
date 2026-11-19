@@ -10,7 +10,7 @@ frames are faster than the given time; 50 ms is 20 fps.
 
   | Map | Where | Measured p95 |
   |---|---|---:|
-  | `jlair2` | the Jabberwock fight, worst during its fire breath | about 62 ms |
+  | `jlair2` | the Jabberwock fight, worst during its fire breath | about 63 to 65 ms |
   | `wchess1` | the chess board fights | about 53 to 63 ms |
   | `skool1` | the busiest part of the map | about 51 ms |
 
@@ -25,6 +25,8 @@ frames are faster than the given time; 50 ms is 20 fps.
 - Skies use the original sky art and move, but a few sky effects are missing: animated sprite deforms, wave
   ripples on sky surfaces, and the sky fade in `fortress1`.
 - Water does not move and has no reflections.
+- Fog on walls and floors is worked out at the corners of each surface, not for every pixel. Large surfaces that
+  cross the edge of a fog bank can look lighter or darker than on PC, for example some walls in `fortress1`.
 - In some places, scenery or smoke can show through walls.
 - The Fortress of Doors 2 camera has a reported problem that is still under investigation.
 
