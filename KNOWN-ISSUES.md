@@ -14,6 +14,8 @@ frames are faster than the given time; 50 ms is 20 fps.
   | `wchess1` | the chess board fights | about 53 to 63 ms |
   | `skool1` | the busiest part of the map | about 51 ms |
 
+- When a boss fight starts (the Mad Hatter, the Jabberwock), the game freezes for about half a second while it
+  saves its checkpoint.
 - Coverage: nine maps were measured while playing, through fights or a recorded route. The other maps were
   measured standing at their entrance only, so a heavy scene deeper in one of them can be slower than this list says.
 - The render scale is 0.75 to keep the frame rate up, so the picture is softer than on PC.
