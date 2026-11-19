@@ -4,7 +4,8 @@ An unofficial native port of American McGee's Alice (2000) to the PlayStation Vi
 [Looking Glass](https://github.com/looking-glass-project/LookingGlass), an open-source reimplementation of the
 game's engine written in Rust, compiled for the Vita with vitaGL.
 
-**No game data is included.** You need your own copy of the game's PC files.
+**No game data is included.** You need your own copy of the game's PC files. The only original artwork in the
+VPK is its LiveArea page (background, icon and start card); see [CREDITS.md](CREDITS.md).
 
 > Status: release candidate, not published yet. The first release will appear under
 > [Releases](../../releases).

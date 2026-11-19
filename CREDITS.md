@@ -22,5 +22,7 @@ bundle attached to each release holds their sources and the object files needed 
 ## Game
 
 American McGee's Alice and its original content belong to Electronic Arts and their respective rights holders.
-No game assets and no Sony shader compiler are included. This port is not endorsed by Electronic Arts, Sony or
-the Looking Glass project.
+The LiveArea background, bubble icon and start card in the VPK use official American McGee's Alice artwork
+(promotional art and the European PC box art); that artwork belongs to Electronic Arts. No game data (the `.pk3`
+archives, maps, models, sounds) and no Sony shader compiler are included. This port is not endorsed by Electronic
+Arts, Sony or the Looking Glass project.
