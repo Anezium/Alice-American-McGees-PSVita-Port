@@ -6,18 +6,27 @@ An unofficial native port of American McGee's Alice (2000), built on the open-so
 The VPK does not include the PC game files or the Sony shader compiler. See [Credits and licences](CREDITS.md)
 for the LiveArea artwork and third-party notices.
 
+## Screenshots (captured on PS Vita)
+
+| | |
+| :---: | :---: |
+| ![Mad Hatter boss arena on PS Vita](screenshots/gameplay-mad-hatter.png)<br>*Mad Hatter boss arena* | ![Queen of Hearts throne room on PS Vita](screenshots/gameplay-queens-lair.png)<br>*Queen of Hearts' throne room* |
+| ![Original PC World Map loading screen on PS Vita](screenshots/world-map-loading.png)<br>*Original PC World Map loading screen* | ![Cheshire Cat dialogue with French subtitles on PS Vita](screenshots/dialogue-french-subtitles.png)<br>*Cheshire Cat dialogue (French pack)* |
+
 ## What you need
 
 - A homebrew-enabled PS Vita with VitaShell. PlayStation TV has not been tested.
 - `libshacccg.suprx` at `ur0:data/libshacccg.suprx`. If it is missing, extract it from your console with
   [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D).
-- Your own English 2011 PC edition of American McGee's Alice. The six required PK3s are listed below.
+- Your own English 2011 PC edition of American McGee's Alice, bundled with *Alice: Madness Returns: The Complete Collection*
+  (files live under `Alice1/bin/base/`). The six required PK3s are listed below. The original 2000 CD-ROM release and the
+  standalone Steam release of *Alice: Madness Returns* do not include this layout.
 - About 700 MB free on `ux0:` for the base game, port and shader cache. Optional language packs take extra space.
 
 ## Install
 
 1. Download `AmericanMcGeesAlice.vpk` from [Releases](https://github.com/Anezium/Alice-American-McGees-PSVita-Port/releases) and install it with VitaShell.
-2. Copy these six files from the PC game's `base/` directory to `ux0:data/alice/base/`, keeping their names.
+2. Copy these six files from the PC game's `Alice1/bin/base/` directory to `ux0:data/alice/base/`, keeping their names.
 
    | File | Size (bytes) |
    | --- | ---: |
@@ -35,19 +44,13 @@ for the LiveArea artwork and third-party notices.
 
 ### Optional languages
 
-Copy the original pack into `ux0:data/alice/base/loc/`. Use `base_f.pk3` for French, `base_g.pk3` for German
-or `base_s.pk3` for Spanish. Keep all six base files in `ux0:data/alice/base/`.
+English is built into the six base files above. For French, German or Spanish, copy the original pack into
+`ux0:data/alice/base/loc/`: `base_f.pk3` (French), `base_g.pk3` (German) or `base_s.pk3` (Spanish). Keep all six
+base files in `ux0:data/alice/base/`. Checksums for the optional packs are in [INSTALL-CHECK.md](INSTALL-CHECK.md).
 
 In **Game Options**, set **Language**, select **Apply**, then restart the game. **Auto** uses your Vita's
 system language if its pack is installed and otherwise falls back to English. French was tested on Vita.
 German and Spanish were tested on a computer only. Vita saves can be shared across languages.
-
-### Updating from a private test build
-
-Back up `ux0:data/alice/private/` first. Remove the old LiveArea bubble before installing v1.0 if it shows a
-higher test version or uses a different LiveArea layout. Leave `ux0:data/alice/` and your saves in place.
-If an old `vita_renderer.json` exists under `private/`, move it out of that directory to use the release's
-built-in settings. PC saves cannot be imported.
 
 ## Default controls
 
@@ -68,6 +71,19 @@ built-in settings. PC saves cannot be imported.
 The touch screen also works in menus. Use **PS Vita Controls** to remap buttons. **Game Options** includes
 **Always Run**, **Stick Deadzone** and **Frame Limit**. Frame Limit is **Off** by default. To use the optional
 **30 FPS** cap, select it, choose **Apply**, then restart the game.
+
+## FAQ and troubleshooting
+
+- **Do I need PSVshell or an overclock plugin?**
+  No. The port requests 444 MHz CPU and 222 MHz GPU clocks itself when launched.
+- **Where are saves stored? Can I import PC saves?**
+  Saves are stored in `ux0:data/alice/private/saves/`. PC saves cannot be imported.
+- **Black screen or crash on first launch:**
+  Check that `ur0:data/libshacccg.suprx` is present (extract it with [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D))
+  and wait for initial shader compilation on first launch. Verify your PK3 sizes and hashes against [INSTALL-CHECK.md](INSTALL-CHECK.md).
+- **Reporting a bug:**
+  Include the chapter or area, whether **Frame Limit (30 FPS)** or a language pack is enabled, and the steps to
+  reproduce it. Do not attach copyrighted PC game files.
 
 ## Release and source
 
