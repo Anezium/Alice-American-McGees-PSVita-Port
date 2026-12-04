@@ -26,8 +26,15 @@ checked on Vita across chapter loads, a Labyrinthine Revenge death retry, an in-
 and the authored Dementia → Pandemonium exit. The World Map was also checked in French. Separate tests
 of the frame limit covered both modes across restarts and suspend/resume.
 
-These are targeted tests, not a guarantee of 30 fps or of identical rendering to the PC game.
-See [known issues](KNOWN-ISSUES.md) for measured examples and limitations.
+These are targeted tests, not a full playthrough of the final VPK. A fresh VitaShell installation and
+an attended start-to-finish audio check of both films are not part of this qualification.
+
+## Known limitations and ongoing work
+
+Expect occasional drops below 30 FPS, longer loads, and some visual differences from PC. Original PC
+saves cannot be imported. The next priorities are smoother heavy fights, shorter loading and checkpoint
+pauses, and selected visual parity improvements. See the [known limitations and ongoing work](KNOWN-ISSUES.md)
+for test scope, compatibility, and reports still being investigated.
 
 ## Downloads
 

@@ -71,7 +71,7 @@ The touch screen also works in menus. Use **PS Vita Controls** to remap buttons.
 
 ## Release and source
 
-See the [v1.0 release notes](RELEASE-NOTES-v1.0.md) and [known issues](KNOWN-ISSUES.md). The game does not
+See the [v1.0 release notes](RELEASE-NOTES-v1.0.md) and [known limitations and ongoing work](KNOWN-ISSUES.md). The game does not
 hold 30 fps in all scenes.
 
 The [engine source for this build](https://github.com/Anezium/LookingGlass-PSVita/tree/8779401052fe8a0804a0fb1679046dc44d706286)
