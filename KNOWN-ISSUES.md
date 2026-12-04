@@ -3,10 +3,14 @@
 ## Performance
 
 - The game does not hold 30 fps everywhere. Busy fights, effects and a few transitions can still slow it down.
-  On two recorded Vita replays of the final candidate, 95% of sampled frames took at most **48.15 ms**
+  On two recorded Vita replays of the integrated release profile, 95% of sampled frames took at most **48.15 ms**
   in Skool Daze and **43.30 ms** in Pale Realm. Other scenes can run slower.
 - The first launch or visit to a level can take longer while shaders are prepared. Some chapter loads take
   tens of seconds, and boss checkpoints can still cause a short pause.
+- The optional 30 FPS cap is a ceiling, not a guarantee. A change to Frame Limit takes effect after
+  choosing **Apply** and restarting.
+- On four paired Vita tests, preparing and displaying the World Map added about 0.35–0.64 seconds to
+  the overall load. Results vary by map and storage.
 - Hollow Hideaway overlaps some work between frames for steadier pacing, at the cost of extra input delay.
 - Internal render scale is 0.75, so the picture is softer than on PC.
 

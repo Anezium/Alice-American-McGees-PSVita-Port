@@ -66,13 +66,14 @@ built-in settings. PC saves cannot be imported.
 | Start | Pause menu |
 
 The touch screen also works in menus. Use **PS Vita Controls** to remap buttons. **Game Options** includes
-**Always Run** and **Stick Deadzone**.
+**Always Run**, **Stick Deadzone** and **Frame Limit**. Frame Limit is **Off** by default. To use the optional
+**30 FPS** cap, select it, choose **Apply**, then restart the game.
 
 ## Release and source
 
 See the [v1.0 release notes](RELEASE-NOTES-v1.0.md) and [known issues](KNOWN-ISSUES.md). The game does not
 hold 30 fps in all scenes.
 
-The [engine source for this build](https://github.com/Anezium/LookingGlass-PSVita/tree/9426efa0f5f7c8a3b7ab474114d5905f65369487)
+The [engine source for this build](https://github.com/Anezium/LookingGlass-PSVita/tree/8779401052fe8a0804a0fb1679046dc44d706286)
 is in the Looking Glass Vita fork. The LGPL source and relink bundle and third-party notices accompany the VPK.
 See [Credits and licences](CREDITS.md).

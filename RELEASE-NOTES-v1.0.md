@@ -9,6 +9,10 @@ compiler are included. Follow the [installation guide](README.md#install).
 - Dedicated **PS Vita Controls** screen, adjustable stick deadzone and a working **Always Run** option.
 - Optional original French, German and Spanish packs, with accented subtitles and shared Vita saves.
   French was verified on Vita. German and Spanish were checked on a computer only.
+- The original PC World Map appears during loads, with the destination badge, localized title and progress
+  lights. It reads the artwork from the player's PK3 files.
+- One VPK, with an optional **30 FPS** limit in **Game Options**. The default is **Off**. Apply the change
+  and restart to switch modes.
 - Extra pages in the save and load menu, with save previews.
 - Faster loading and death retries, improved character drawing in busy scenes and a smoother opening fall.
 - Scenery flames in Royal Rage, Battle Royale and Fortress of Doors. Selected background mushrooms animate
@@ -17,10 +21,10 @@ compiler are included. Follow the [installation guide](README.md#install).
 
 ## What was tested
 
-The integrated build loaded and sampled all 36 maps on Vita without a crash or failed allocation. Ten death
-retries in Labyrinthine Revenge succeeded, with a median of 19.7 seconds. A separate retry succeeded after
-suspending during its load. Final-candidate checks covered the Vita controls, French pack selection and
-subtitles, loading an English Vita save and recovery after suspend.
+Earlier builds of the release profile loaded and sampled all 36 maps on Vita. The final candidate was
+checked on Vita across chapter loads, a Labyrinthine Revenge death retry, an in-game manual save load,
+and the authored Dementia → Pandemonium exit. The World Map was also checked in French. Separate tests
+of the frame limit covered both modes across restarts and suspend/resume.
 
 These are targeted tests, not a guarantee of 30 fps or of identical rendering to the PC game.
 See [known issues](KNOWN-ISSUES.md) for measured examples and limitations.
@@ -34,7 +38,7 @@ See [known issues](KNOWN-ISSUES.md) for measured examples and limitations.
 | `THIRD_PARTY_NOTICES-vita.txt` | Third-party licence and attribution notices |
 | `SHA256SUMS` | Checksums for these three files |
 
-[Engine source at the release commit](https://github.com/Anezium/LookingGlass-PSVita/tree/9426efa0f5f7c8a3b7ab474114d5905f65369487)
+[Engine source at the release commit](https://github.com/Anezium/LookingGlass-PSVita/tree/8779401052fe8a0804a0fb1679046dc44d706286)
 
 American McGee's Alice belongs to Electronic Arts. This project is not affiliated with or endorsed by
 Electronic Arts, Sony or the Looking Glass project.
