@@ -14,20 +14,22 @@ compiler are included. Follow the [installation guide](README.md#install).
 - One VPK, with an optional **30 FPS** limit in **Game Options**. The default is **Off**. Apply the change
   and restart to switch modes.
 - Extra pages in the save and load menu, with save previews.
-- Faster loading and death retries, improved character drawing in busy scenes and a smoother opening fall.
+- Optimized loading, death retries, character rendering in busy scenes, and the opening fall, compared with earlier private Vita builds.
 - Scenery flames in Royal Rage, Battle Royale and Fortress of Doors. Selected background mushrooms animate
-  in Centipede's Sanctum and Caterpillar's Plot.
+  in Centipede's Sanctum and Caterpillar's Plot. The former was checked on an earlier Vita build and the
+  latter on a computer.
 - Recovery from stale archive handles after a PS-button suspend, including when a level is loading.
 
 ## What was tested
 
-Earlier builds of the release profile loaded and sampled all 36 maps on Vita. The final candidate was
-checked on Vita across chapter loads, a Labyrinthine Revenge death retry, an in-game manual save load,
-and the authored Dementia → Pandemonium exit. The World Map was also checked in French. Separate tests
-of the frame limit covered both modes across restarts and suspend/resume.
+An earlier build loaded and sampled all 36 maps for 60 seconds each on Vita. The build immediately
+before the World Map also passed Frame Limit tests in both modes across restarts and suspend/resume.
+The exact final executable was checked uncapped on Vita across chapter loads, a Labyrinthine Revenge
+death retry, an in-game manual save load, the authored Dementia → Pandemonium exit, and a French World Map load.
 
-These are targeted tests, not a full playthrough of the final VPK. A fresh VitaShell installation and
-an attended start-to-finish audio check of both films are not part of this qualification.
+These are targeted tests, not a full Vita playthrough. We have not tested a fresh VitaShell install,
+rerun 30 FPS mode on the final executable, or done an attended play and audio check of the final build,
+including both films.
 
 ## Known limitations and ongoing work
 

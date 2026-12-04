@@ -16,7 +16,7 @@ for the LiveArea artwork and third-party notices.
 
 ## Install
 
-1. Download `AmericanMcGeesAlice.vpk` from [Releases](../../releases) and install it with VitaShell.
+1. Download `AmericanMcGeesAlice.vpk` from [Releases](https://github.com/Anezium/Alice-American-McGees-PSVita-Port/releases) and install it with VitaShell.
 2. Copy these six files from the PC game's `base/` directory to `ux0:data/alice/base/`, keeping their names.
 
    | File | Size (bytes) |
