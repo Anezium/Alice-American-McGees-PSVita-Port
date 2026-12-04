@@ -18,6 +18,8 @@ The Vita port lives in the fork [Anezium/LookingGlass-PSVita](https://github.com
 The full list of statically linked libraries, with their licences, is in `THIRD_PARTY_NOTICES-vita.txt`. It is
 attached to every release and included in the VPK. Some LGPL libraries are linked statically. The LGPL relink
 bundle attached to each release holds their sources and the object files needed to relink the game.
+For the written source and relink offer, see `SOURCE-OFFER.txt` inside the VPK or contact the maintainer
+through the [engine fork issue tracker](https://github.com/Anezium/LookingGlass-PSVita/issues).
 
 ## Game
 

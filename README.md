@@ -1,30 +1,26 @@
 # American McGee's Alice on PS Vita
 
-An unofficial native port of American McGee's Alice (2000) to the PlayStation Vita. It runs
-[Looking Glass](https://github.com/looking-glass-project/LookingGlass), an open-source reimplementation of the
-game's engine written in Rust, compiled for the Vita with vitaGL.
+An unofficial native port of American McGee's Alice (2000), built on the open-source
+[Looking Glass](https://github.com/looking-glass-project/LookingGlass) engine. **v1.0 is the first public release.**
 
-**No game data is included.** You need your own copy of the game's PC files. The only original artwork in the
-VPK is its LiveArea page (background, icon and start card); see [CREDITS.md](CREDITS.md).
-
-> Status: release candidate, not published yet. The first release will appear under
-> [Releases](../../releases).
+The VPK does not include the PC game files or the Sony shader compiler. See [Credits and licences](CREDITS.md)
+for the LiveArea artwork and third-party notices.
 
 ## What you need
 
-- A PS Vita that can run homebrew (HENkaku, h-encore or Ensō), with VitaShell. The PS TV is untested.
-- The shader compiler `libshacccg.suprx` in `ur0:data/`. If you have played another vitaGL port, it is
-  probably already there. Otherwise, extract it with [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D).
-- The six game archives from the `base` folder of the 2011 PC edition of American McGee's Alice (English).
-- About 700 MB free on `ux0:` (660 MB of game data, plus the app and its shader cache).
+- A homebrew-enabled PS Vita with VitaShell. PlayStation TV has not been tested.
+- `libshacccg.suprx` at `ur0:data/libshacccg.suprx`. If it is missing, extract it from your console with
+  [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D).
+- Your own English 2011 PC edition of American McGee's Alice. The six required PK3s are listed below.
+- About 700 MB free on `ux0:` for the base game, port and shader cache. Optional language packs take extra space.
 
 ## Install
 
-1. Download `AmericanMcGeesAlice.vpk` from the latest release and install it with VitaShell.
-2. Create the folder `ux0:data/alice/base/` and copy these six files into it, keeping their names:
+1. Download `AmericanMcGeesAlice.vpk` from [Releases](../../releases) and install it with VitaShell.
+2. Copy these six files from the PC game's `base/` directory to `ux0:data/alice/base/`, keeping their names.
 
    | File | Size (bytes) |
-   |---|---:|
+   | --- | ---: |
    | `pak0.pk3` | 289,276,327 |
    | `pak1_large.pk3` | 157,856,770 |
    | `pak2.pk3` | 102,269,403 |
@@ -32,60 +28,51 @@ VPK is its LiveArea page (background, icon and start card); see [CREDITS.md](CRE
    | `pak4_english.pk3` | 49,731 |
    | `pak5_mod.pk3` | 18,133,775 |
 
-   VitaShell's FTP server or USB mode both work. `pak0_low.pk3` does not replace `pak0.pk3`.
-   SHA-256 hashes of the tested files are in [INSTALL-CHECK.md](INSTALL-CHECK.md) if you want to check your copy.
-3. Close VitaShell and start **American McGee's Alice** from LiveArea.
+   `pak0_low.pk3` does not replace `pak0.pk3`. See [file sizes and SHA-256 checksums](INSTALL-CHECK.md)
+   to check your copy. An installer or homebrew catalogue can install the VPK but cannot supply the PC files.
+3. Close VitaShell and launch **American McGee's Alice** from LiveArea. First launch can take longer while
+   shaders are prepared. If a required file is missing, the game reports its expected location.
 
-### Updating from an earlier build
+### Optional languages
 
-1. Back up `ux0:data/alice/private/` (saves and settings).
-2. Delete the old bubble from LiveArea first, then install the new VPK. Installing over an existing bubble keeps
-   the old LiveArea pictures.
-3. Delete `ux0:data/alice/private/vita_renderer.json` if it exists. The game then uses the settings built into
-   this version. An older file can turn off newer improvements without any message.
-4. Leave the `saves` folder in place. Your saves keep working.
+Copy the original pack into `ux0:data/alice/base/loc/`. Use `base_f.pk3` for French, `base_g.pk3` for German
+or `base_s.pk3` for Spanish. Keep all six base files in `ux0:data/alice/base/`.
 
-The first launch builds the shader cache and takes longer than later launches. If a file is missing, the game
-shows the folder and the missing names, then exits when you press OK. If the shader compiler is missing, it says so
-and exits too.
+In **Game Options**, set **Language**, select **Apply**, then restart the game. **Auto** uses your Vita's
+system language if its pack is installed and otherwise falls back to English. French was tested on Vita.
+German and Spanish were tested on a computer only. Vita saves can be shared across languages.
 
-## Controls
+### Updating from a private test build
 
-| Button | In game |
-|---|---|
-| Left stick | Move. Push it partway to walk, all the way to run |
+Back up `ux0:data/alice/private/` first. Remove the old LiveArea bubble before installing v1.0 if it shows a
+higher test version or uses a different LiveArea layout. Leave `ux0:data/alice/` and your saves in place.
+If an old `vita_renderer.json` exists under `private/`, move it out of that directory to use the release's
+built-in settings. PC saves cannot be imported.
+
+## Default controls
+
+| Input | Action |
+| --- | --- |
+| Left stick | Move. Push partway to walk or all the way to run |
 | Right stick | Look |
-| R | Primary attack |
-| L | Alternate attack |
-| Cross | Jump, climb, swim up. Confirm in menus |
-| Square | Interact, use |
-| Triangle | Retry, skip a scene |
-| Circle | Dive, swim down. Back in menus |
+| R / L | Primary / alternate attack |
+| Cross | Jump, climb, swim up, confirm |
+| Square | Interact or use |
+| Triangle | Retry or skip a scene |
+| Circle | Dive, swim down, go back |
 | D-pad left / right | Previous / next toy |
-| D-pad up | Cheshire Cat hint |
-| D-pad down | Inventory |
+| D-pad up / down | Cheshire Cat hint / inventory |
 | Select | Chapter chooser |
-| Start | Pause menu (save, load, options) |
+| Start | Pause menu |
 
-The touch screen also works in menus.
+The touch screen also works in menus. Use **PS Vita Controls** to remap buttons. **Game Options** includes
+**Always Run** and **Stick Deadzone**.
 
-## Saves and settings
+## Release and source
 
-Saves, settings and the shader cache live in `ux0:data/alice/private/`. Back up that folder before you update.
-Saves from the PC version are not compatible. Deleting the app from LiveArea leaves `ux0:data/alice/` in place;
-delete that folder yourself to remove the game data and saves.
+See the [v1.0 release notes](RELEASE-NOTES-v1.0.md) and [known issues](KNOWN-ISSUES.md). The game does not
+hold 30 fps in all scenes.
 
-## Performance
-
-Most maps run between 20 and 30 fps, at 0.75 render scale. Big fights and explosions can still
-slow it down. Making it faster is the main work after the first release; see [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
-
-## Source code and licences
-
-- Engine source for this port: [Anezium/LookingGlass-PSVita](https://github.com/Anezium/LookingGlass-PSVita), a fork of
-  Looking Glass with the Vita backend.
-- Every release ships the third-party notices and the LGPL relink bundle next to the VPK.
-  See [CREDITS.md](CREDITS.md).
-
-American McGee's Alice and its content belong to Electronic Arts. This project is not affiliated with or endorsed
-by Electronic Arts, Sony or the Looking Glass project.
+The [engine source for this build](https://github.com/Anezium/LookingGlass-PSVita/tree/9426efa0f5f7c8a3b7ab474114d5905f65369487)
+is in the Looking Glass Vita fork. The LGPL source and relink bundle and third-party notices accompany the VPK.
+See [Credits and licences](CREDITS.md).

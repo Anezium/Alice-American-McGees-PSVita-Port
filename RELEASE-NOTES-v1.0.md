@@ -1,34 +1,40 @@
-# American McGee's Alice for PS Vita, version 1.0
+# American McGee's Alice for PS Vita — v1.0
 
-First public release of the unofficial native port. It runs the Looking Glass engine, rebuilt for the Vita.
-You need your own copy of the 2011 PC game files; none are included.
+The first public release of this unofficial native port. It runs the Looking Glass engine on PS Vita and
+requires the game files from your own English 2011 PC edition. Neither the PC files nor the Sony shader
+compiler are included. Follow the [installation guide](README.md#install).
 
-## Install
+## Highlights
 
-Follow [README.md](README.md). If you installed an earlier test build, delete its bubble first and remove an old
-`ux0:data/alice/private/vita_renderer.json`, as the README explains.
+- Dedicated **PS Vita Controls** screen, adjustable stick deadzone and a working **Always Run** option.
+- Optional original French, German and Spanish packs, with accented subtitles and shared Vita saves.
+  French was verified on Vita. German and Spanish were checked on a computer only.
+- Extra pages in the save and load menu, with save previews.
+- Faster loading and death retries, improved character drawing in busy scenes and a smoother opening fall.
+- Scenery flames in Royal Rage, Battle Royale and Fortress of Doors. Selected background mushrooms animate
+  in Centipede's Sanctum and Caterpillar's Plot.
+- Recovery from stale archive handles after a PS-button suspend, including when a level is loading.
 
-## What to expect
+## What was tested
 
-- Most of the game runs at 20 fps or more while you play, at 0.75 render scale. 30 fps is the goal for later
-  versions.
-- The original skies are back and move.
-- Fog is back on walls and floors, as on PC (the Vale of Tears is the clearest case). On the Vita it is worked out
-  at the corners of each surface rather than for every pixel, so a large wall at the edge of a fog bank can look a
-  little lighter or darker than on PC.
-- Three places still drop below 20 fps: the Jabberwock fight, the chess board fights and the busiest part of
-  `skool1`. See [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+The integrated build loaded and sampled all 36 maps on Vita without a crash or failed allocation. Ten death
+retries in Labyrinthine Revenge succeeded, with a median of 19.7 seconds. A separate retry succeeded after
+suspending during its load. Final-candidate checks covered the Vita controls, French pack selection and
+subtitles, loading an English Vita save and recovery after suspend.
 
-## Files
+These are targeted tests, not a guarantee of 30 fps or of identical rendering to the PC game.
+See [known issues](KNOWN-ISSUES.md) for measured examples and limitations.
 
-| File | What it is |
-|---|---|
-| `AmericanMcGeesAlice.vpk` | the game, install with VitaShell |
-| `alice-lgpl-rc23.tar.gz` | LGPL sources and object files to relink the game |
-| `THIRD_PARTY_NOTICES-vita.txt` | licences of every library linked into the game |
-| `SHA256SUMS` | checksums of the files above |
+## Downloads
 
-Engine source: tag `vita-v1.0.0` on [Anezium/LookingGlass-PSVita](https://github.com/Anezium/LookingGlass-PSVita).
+| File | Contents |
+| --- | --- |
+| `AmericanMcGeesAlice.vpk` | Native PS Vita port. Title ID `ALICELG01`, Vita version `01.00` |
+| `alice-lgpl-v1.0.tar.gz` | Corresponding LGPL library sources and material to relink the build |
+| `THIRD_PARTY_NOTICES-vita.txt` | Third-party licence and attribution notices |
+| `SHA256SUMS` | Checksums for these three files |
 
-American McGee's Alice belongs to Electronic Arts. This project is not affiliated with or endorsed by Electronic
-Arts, Sony or the Looking Glass project.
+[Engine source at the release commit](https://github.com/Anezium/LookingGlass-PSVita/tree/9426efa0f5f7c8a3b7ab474114d5905f65369487)
+
+American McGee's Alice belongs to Electronic Arts. This project is not affiliated with or endorsed by
+Electronic Arts, Sony or the Looking Glass project.

@@ -1,37 +1,26 @@
-# Known issues
-
-This list covers version 1.0. Frame times were measured on a PS Vita at 0.75 render scale. "p95" means 95% of
-frames are faster than the given time; 50 ms is 20 fps.
+# Known issues — v1.0
 
 ## Performance
 
-- Most of the game stays at or above 20 fps while you play. The goal of 30 fps is not reached yet.
-- Three places still drop below 20 fps for long stretches (map file names):
-
-  | Map | Where | Measured p95 |
-  |---|---|---:|
-  | `jlair2` | the Jabberwock fight, worst during its fire breath | about 63 to 65 ms |
-  | `wchess1` | the chess board fights | about 53 to 63 ms |
-  | `skool1` | the busiest part of the map | about 51 ms |
-
-- When a boss fight starts (the Mad Hatter, the Jabberwock), the game freezes for about half a second while it
-  saves its checkpoint.
-- Coverage: nine maps were measured while playing, through fights or a recorded route. The other maps were
-  measured standing at their entrance only, so a heavy scene deeper in one of them can be slower than this list says.
-- The render scale is 0.75 to keep the frame rate up, so the picture is softer than on PC.
+- The game does not hold 30 fps everywhere. Busy fights, effects and a few transitions can still slow it down.
+  On two recorded Vita replays of the final candidate, 95% of sampled frames took at most **48.15 ms**
+  in Skool Daze and **43.30 ms** in Pale Realm. Other scenes can run slower.
+- The first launch or visit to a level can take longer while shaders are prepared. Some chapter loads take
+  tens of seconds, and boss checkpoints can still cause a short pause.
+- Hollow Hideaway overlaps some work between frames for steadier pacing, at the cost of extra input delay.
+- Internal render scale is 0.75, so the picture is softer than on PC.
 
 ## Picture
 
-- Skies use the original sky art and move, but a few sky effects are missing: animated sprite deforms, wave
-  ripples on sky surfaces, and the sky fade in `fortress1`.
-- Water does not move and has no reflections.
-- Fog on walls and floors is worked out at the corners of each surface, not for every pixel. Large surfaces that
-  cross the edge of a fog bank can look lighter or darker than on PC, for example some walls in `fortress1`.
-- In some places, scenery or smoke can show through walls.
-- The Fortress of Doors 2 camera has a reported problem that is still under investigation.
+- Fine surface detail layers are disabled. Fog can look different on large surfaces near a fog-bank edge.
+- Water has moving highlights but does not reflect nearby scenery. Live camera views are missing in Fortress
+  of Doors and Skool's Out, and live mirrors are missing in Crazed Clockwork and Castle Keep.
+- Some ropes look stiff while Alice swings. Some background objects remain static, dynamic lights do not
+  light the world and particle counts are limited.
 
-## Other
+## Compatibility
 
-- The first launch, and the first visit to a map, can take longer while shaders compile.
-- Saves from the PC version cannot be loaded.
-- Only the English 2011 PC files were tested.
+- The tested game data is the English 2011 PC edition. Other editions and PlayStation TV are not verified.
+- PC saves cannot be imported. Back up your Vita saves before changing builds.
+- French was tested on Vita. German and Spanish were tested on a computer only. Changing language requires
+  a restart. See the [installation guide](README.md#optional-languages) for pack names.
