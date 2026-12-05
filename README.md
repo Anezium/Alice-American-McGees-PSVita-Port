@@ -95,3 +95,13 @@ hold 30 fps in all scenes.
 The [engine source for this build](https://github.com/Anezium/LookingGlass-PSVita/tree/8779401052fe8a0804a0fb1679046dc44d706286)
 is in the Looking Glass Vita fork. The LGPL source and relink bundle and third-party notices accompany the VPK.
 See [Credits and licences](CREDITS.md).
+
+## Support
+
+This port is free and open source. If you enjoy it and want to support my Vita ports, you can buy me a coffee on Ko-fi (completely optional):
+
+<p>
+  <a href="https://ko-fi.com/anezium" target="_blank">
+    <img height="36" style="border:0px;height:36px;" src="https://storage.ko-fi.com/cdn/kofi4.png?v=6" border="0" alt="Buy Me a Coffee at ko-fi.com" />
+  </a>
+</p>
