@@ -3,6 +3,8 @@
 An unofficial native port of American McGee's Alice (2000), built on the open-source
 [Looking Glass](https://github.com/looking-glass-project/LookingGlass) engine. **v1.0 is the first public release.**
 
+**[Download v1.0 (VPK)](https://github.com/Anezium/Alice-American-McGees-PSVita-Port/releases/tag/v1.0)** | **[Engine Source Code (LookingGlass-PSVita)](https://github.com/Anezium/LookingGlass-PSVita/tree/v1.0)** | **[Known Limitations](KNOWN-ISSUES.md)**
+
 The VPK does not include the PC game files or the Sony shader compiler. See [Credits and licences](CREDITS.md)
 for the LiveArea artwork and third-party notices.
 
